@@ -1,3 +1,4 @@
+import { MiracleDiet } from "../MiracleDiet";
 /* DARIK_PLATFORM_INTERMEDIARY_TERMS_336 */
 /* DARIK_PLATFORM_INTERMEDIARY_TERMS_BILINGUAL_334 */
 
@@ -1068,6 +1069,7 @@ export default function DarikTermsPage() {
           </div>
         </div>
 
+        <MiracleDiet page="terms" />
         <TermsLanguage
           language="en"
           updated="LAST UPDATED AUGUST 27, 2026"

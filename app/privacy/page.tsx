@@ -1,3 +1,4 @@
+import { MiracleDiet } from "../MiracleDiet";
 /* DARIK_PUBLIC_APP_LEGAL_320 */
 /* DARIK_PUBLIC_APP_LEGAL_BILINGUAL_STACK_322 */
 /* DARIK_APPLE_PRIVACY_XAI_DISCLOSURE_325 */
@@ -19,6 +20,7 @@ export default function DarikPrivacyPage() {
           <span className={styles.badge}>Privacy</span>
         </div>
 
+        <MiracleDiet page="privacy" />
         <section id="english">
           <header className={styles.hero}>
             <p className={styles.eyebrow}>LAST UPDATED AUGUST 26, 2026</p>

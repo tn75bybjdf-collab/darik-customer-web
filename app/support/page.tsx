@@ -1,3 +1,4 @@
+import { MiracleDiet } from "../MiracleDiet";
 /* DARIK_PUBLIC_APP_LEGAL_320 */
 /* DARIK_PUBLIC_APP_LEGAL_BILINGUAL_STACK_322 */
 /* DARIK_APP_STORE_SUPPORT_HARDENING_325 */
@@ -27,6 +28,7 @@ export default function DarikSupportPage() {
           <span className={styles.badge}>Support</span>
         </div>
 
+        <MiracleDiet page="support" />
         <section id="english">
           <div className={styles.hero}>
             <p className={styles.eyebrow}>DARIK SUPPORT — JORDAN</p>
