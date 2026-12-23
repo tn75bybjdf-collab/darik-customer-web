@@ -1,4 +1,4 @@
-import { MiracleDiet } from "../MiracleDiet";
+import { MiracleDiet } from "../MiraclePolicy";
 /* DARIK_PLATFORM_INTERMEDIARY_TERMS_336 */
 /* DARIK_PLATFORM_INTERMEDIARY_TERMS_BILINGUAL_334 */
 
